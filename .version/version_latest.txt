@@ -1,2 +1,2 @@
-alpine: 3.24.4
-msmtp: msmtp version 1.8.32
+alpine: 3.25.0
+msmtp: msmtp version 1.8.34
