@@ -16,6 +16,10 @@
 ## 📦 Image Versions
 
 <!-- VERSION_START -->
+### 🧱 Version v1.3.11
+- alpine: 3.25.0
+- msmtp: msmtp version 1.8.34
+
 ### 🧱 Version 1.3.10
 - alpine: 3.24.4
 - msmtp: msmtp version 1.8.32
