@@ -28,7 +28,6 @@
 - alpine: 3.24.3
 - msmtp: msmtp version 1.8.32
 
-
 ### 🧱 Version v1.2.8
 
 - alpine: 3.24.2
@@ -275,6 +274,13 @@ docker run --rm \
 ---
 
 ## 📝 Changelog
+
+### [v1.2.10] - 2026-05-11
+
+#### 🔄 Updated
+
+- Updated `Alpine` to `3.25.0`
+- Updated `msmtp` to version `1.8.34`
 
 ### [v1.2.10] - 2026-05-11
 
